@@ -2,6 +2,8 @@
 
 A production-quality, hackathon-ready universal foundation designed to eliminate boilerplate fatigue so you can immediately build and ship your product.
 
+[What I set up before a hackathon](https://www.hrushi.tech/projects/hackathon-starter/) and how I reused it for PraviAI.
+
 ---
 
 ## ⚡️ The Hackathon Philosophy
